@@ -1,6 +1,6 @@
 # Scholarship Exploration: From Student Questions to Consultation
 
-**A quiz-style web prototype that uses scholarship interest as an entry point to study consultation.** I developed the concept after conversations with students during school-visit briefings in Mongolia highlighted the importance of affordability and scholarships.
+**A quiz-style web prototype that uses scholarship interest as an entry point to study consultation.** I proposed the concept after conversations with students during school-visit briefings in Mongolia highlighted the importance of affordability and scholarships.
 
 **Public entry points:** [UNIE homepage](https://unie.kr/) · [linked prototype](http://unie-test-kiro.s3-website-us-west-2.amazonaws.com/). [Back to profile](../README.md).
 
@@ -8,7 +8,7 @@
 
 The conversations in Mongolia led me to focus on a short scholarship-oriented quiz that could attract interest, offer example options, and connect the student with the company's consultation path. This was a qualitative product observation from conversations, rather than a statistical survey.
 
-I turned that observation into the concept, designed and implemented the prototype, and connected the result flow to company consultation. I set up student-response recording in Google Sheets for follow-up and used GA4 behavior tracking to examine interest and drop-off within the page.
+My contribution was identifying the recurring scholarship concern and proposing an example-based route into UNIE's counselling service. The team prototype uses Google Sheets response recording and GA4 tracking; the technical implementation described below is product-level evidence, not a claim that I personally built every component.
 
 No individual student's information or conversation is included here.
 
@@ -45,7 +45,7 @@ The rules and example values are prototype content. They require verification ag
 
 The public UNIE site links to the prototype. Its implementation and static deployment artifacts were inspected without submitting personal information or testing the live data destinations.
 
-That inspection supports the React/Vite/Tailwind frontend, S3 hosting, rule-based examples, consultation flow, and presence of integration code. My product motivation, work responsibility, Sheets follow-up intent, and GA4 review intent are based on my confirmed account of the work.
+That inspection supports the React/Vite/Tailwind frontend, S3 hosting, rule-based examples, consultation flow, and presence of integration code. My personal contribution is the field observation and proposed scholarship-to-counselling journey. The implementation evidence establishes the project's technical scope; it does not independently establish authorship of individual integrations.
 
 Current form delivery and analytics operation were not independently tested for this documentation review. No conversion rate, active-user count, admission result, scholarship outcome, or measured uplift is asserted.
 
