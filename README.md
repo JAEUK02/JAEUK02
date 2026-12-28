@@ -1,10 +1,31 @@
 # Hi, I'm Jaeuk Lee
 
-I work across technical product planning and hands-on implementation, turning user needs into multilingual tools, Python applications, and applied machine learning prototypes. My academic background combines International Studies and Information Systems at Hanyang University.
+I work at the intersection of product planning, full-stack development and UX, building international-education platforms and applied AI prototypes that translate user needs into reliable workflows. My academic background combines International Studies and Information Systems at Hanyang University.
 
 **[LinkedIn](https://www.linkedin.com/in/jaeuk-lee-4723a9305) · [Email](mailto:dlwodnr0223@gmail.com)**
 
-## Start with School Buddy
+## Product work in international education
+
+I lead product planning, UX design and hands-on, AI-assisted implementation of international-education services, from student discovery to admissions and university–agency operations. The projects have different release states and are not presented as one fully integrated production system.
+
+| Project | What I built and contributed | Status |
+| --- | --- | --- |
+| **UNIE.KR — 2027 platform renewal** | Multilingual student journey, programme discovery, education-fair registration, appointment booking, counselling, role-based student management and responsive UI | Major workflows implemented; preparing the new release and final localisation |
+| **CAU Global — international admissions** | Applicant dashboard, guided applications, document review and correction, staff workflow, admissions-result and registration guidance | Implemented and tested in development / preview; operational launch planned |
+| **[UNIE-LINK](https://unie-link.com/) — university–agency CRM** | Event and meeting workflows, partner discovery, consultation records, follow-up communication, resource management and multilingual workspace UX | Live service; continued production improvements |
+| **UNIO — agency workspace** | Student pipeline, list and board views, programme discovery and organisation-scoped workflows | Working prototype; selected concepts inform UNIE-LINK |
+| **UNIONSYS — admissions administration** | Multi-role applicant, university staff, reviewer and administrator workflows; document review, progress tracking and reporting | Working prototype; production readiness is a separate milestone |
+
+My focus is end-to-end product delivery: translating institution and user requirements into clear workflows, designing consistent interfaces, implementing them with development tools, and validating role boundaries, data flows and responsive behaviour. I distinguish verified development and preview results from production deployment and real-world outcomes.
+
+### Earlier work
+
+- **[UNIE website](docs/unie-website.md):** Homepage design and Bubble implementation with custom HTML/CSS, aligned with the planning team. [Public website](https://unie.kr/) · [FAQ](https://unie.kr/faq).
+- **[Scholarship exploration tool](docs/scholarship-tool.md):** Student conversations in Mongolia informed my proposal to make scholarship examples clearer and connect student interest with counselling. The team prototype explored lead collection and analytics; universities determine actual scholarship awards.
+
+The company project repositories are private. These summaries share product-level contributions only; source code, operational configurations, credentials and individual applicant/partner data are not published.
+
+## Start with School Buddy (public code)
 
 [School Buddy](https://github.com/JAEUK02/schoolbuddy) is a team hackathon prototype for multicultural families navigating Korean school notices. It explores the gap between translating a term and explaining what a parent needs to do.
 
@@ -24,18 +45,9 @@ The project implements four language choices and document-context Q&A. It remain
 | [Django2025](https://github.com/JAEUK02/Django2025) | Content models, list/detail views, signup/login, and comment-flow code | Web coursework; comment-flow regression tests and limitations are documented |
 | [Andorid2025](https://github.com/JAEUK02/Andorid2025) | Java Android number-memory game, dynamic layouts, touch events, and UI-thread updates | Android coursework |
 
-## Product work in international education
-
-- **[UNIE website](docs/unie-website.md):** I handled the homepage design and Bubble implementation with custom HTML/CSS, aligning the direction with the planning team in meetings. The case study includes selected interface and implementation evidence. [Public website](https://unie.kr/) · [FAQ](https://unie.kr/faq).
-- **[Scholarship exploration tool](docs/scholarship-tool.md):** Conversations with students during school visits in Mongolia led me to build a quiz prototype around scholarship interest. I designed the route into company consultation, student-response recording in Google Sheets, and GA4 behavior tracking. The prototype uses rule-based example candidates; scholarship awards are determined by universities.
-
-This work grew from AWS study and the School Buddy hackathon into practical use of S3 hosting, lead collection, and GA4 behavior analysis.
-
-These case studies describe the public interfaces, my role, and the implementation approach. Selected implementation evidence is included with approval; full application sources, operational settings, and individual student data are excluded.
-
 ## Technologies in these projects
 
-**Python · Streamlit · AWS Bedrock / S3 · Gemini · PostgreSQL / pgvector · pandas · scikit-learn · LightGBM · TensorFlow · Django · Java / Android · React / Vite / Tailwind · Bubble · Google Sheets · GA4**
+**Python · Streamlit · AWS Bedrock / S3 · Gemini · PostgreSQL / pgvector · pandas · scikit-learn · LightGBM · TensorFlow · Django · Java / Android · React / TypeScript / Next.js / TanStack / Vite / Tailwind · Supabase / Prisma · Bubble · Google Sheets · GA4**
 
 The project links show where each technology is used. Team prototypes, notebook studies, and coursework are identified in their READMEs so that implementation and limitations can be reviewed together.
 
@@ -45,4 +57,4 @@ The project links show where each technology is used. Team prototypes, notebook 
 - Exchange-study background: University of Sheffield and Waseda University.
 - Deloitte Data Analytics Job Simulation through Forage: a training simulation.
 
-日本語サマリー：Python、機械学習、多言語情報ツールの実装と検証に取り組んでいます。各リポジトリのREADMEから、実装例・貢献履歴・プロジェクトの範囲を確認できます。
+日本語サマリー：国際教育分野の多言語Webサービス、入学支援システム、B2B CRMの企画・開発・UX設計に取り組んでいます。公開リポジトリではAIプロトタイプや実装・検証の記録もご覧いただけます。
